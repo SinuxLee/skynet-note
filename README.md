@@ -24,8 +24,8 @@
 - sprotodump 将 sproto 转成其它语言代码
 
 ## 服务间调用
-- 同节点内，skynet.send或skynet.call。send是非阻塞调用；call是阻塞调用。
-- 不同节点间，cluster.send或cluster.call
+- 同节点内，skynet.send 或 skynet.call。send 是非阻塞调用；call 是阻塞调用。
+- 不同节点间，cluster.send 或 cluster.call
 
 ## gate 流程
 main -> watchdog -> agent -> gate

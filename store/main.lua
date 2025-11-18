@@ -17,9 +17,9 @@ skynet.start(function()
 
     assert(db, 'bad db obj')
 
-    local res= db:query("select * from t_gifting")
+    local _, res = db:query("select * from t_gifting")
     if res.badresult then
-        log.warn('%s, errno: %d', res.err,res.errno)
+        log.warn('%s, errno: %d', res.err, res.errno)
         return
     end
 

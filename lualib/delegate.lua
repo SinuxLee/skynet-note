@@ -1,5 +1,4 @@
 local skynet        = require 'skynet'
-local setmetatable  = setmetatable
 local service_field = 'service'
 local _M            = { service = '' }
 
@@ -14,13 +13,9 @@ setmetatable(_M, {
     end
 })
 
-local mt = {
-    __index = _M
-}
-
-function _M:new(name)
+function _M.new(name)
     rawset(_M, service_field, name:upper())
-    return setmetatable({}, mt)
+    return setmetatable({}, { __index = _M })
 end
 
 return _M

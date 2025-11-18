@@ -1,5 +1,3 @@
----@diagnostic disable: lowercase-global
-
 -- 服务加载配置
 root = "/Users/centurygame/work/c/skynet/" -- 自定义变量
 lualoader = root .. "lualib/loader.lua"    -- lua 服务加载器

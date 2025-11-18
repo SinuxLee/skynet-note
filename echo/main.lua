@@ -22,6 +22,8 @@ local function echo()
     end
 end
 
+---@param fd number
+---@param addr string
 local function accpet(fd, addr)
     --启用连接
     log.info("%d connected addr: %s", fd, addr)
@@ -38,7 +40,7 @@ local function accpet(fd, addr)
         end
 
         log.info("server side %d recv %s", fd, readdata)
-        socket.write(fd, readdata..' heihei')
+        socket.write(fd, readdata .. ' heihei')
     end
 end
 

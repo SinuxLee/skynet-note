@@ -25,11 +25,14 @@ local function echo(idx)
     end
 end
 
+---@param fd number
+---@param addr string
 local function accpet(fd, addr)
     --启用连接
     log.info("%d connected addr: %s", fd, addr)
     socket.start(fd)
     clients[fd] = {}
+
     --消息处理
     while true do
         local readdata = socket.read(fd)

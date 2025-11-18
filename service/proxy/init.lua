@@ -14,7 +14,7 @@ local protocol, proxyid = ...
 protocol = protocol or "http"
 proxyid = tonumber(proxyid) or -1
 
-local db_cli = delegate:new('db')
+local db_cli = delegate.new('db')
 
 local function response(id, write, ...)
     local ok, err = httpd.write_response(write, ...)
